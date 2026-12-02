@@ -1,0 +1,17 @@
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\bin\Debug\net10.0\C#Assignment02.exe
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\bin\Debug\net10.0\C#Assignment02.deps.json
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\bin\Debug\net10.0\C#Assignment02.runtimeconfig.json
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\bin\Debug\net10.0\C#Assignment02.runtimeconfig.dev.json
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\bin\Debug\net10.0\C#Assignment02.dll
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\bin\Debug\net10.0\C#Assignment02.pdb
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.AssemblyInfoInputs.cache
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.AssemblyInfo.cs
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.csproj.CoreCompileInputs.cache
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.sourcelink.json
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.dll
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\refint\C#Assignment02.dll
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.pdb
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assignment02.genruntimeconfig.cache
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\ref\C#Assignment02.dll
+E:\Route Academy\Assignments\C#Assignment02\C#Assignment02\obj\Debug\net10.0\C#Assign.68C2EB6E.Up2Date
